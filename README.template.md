@@ -1,35 +1,4 @@
-[![OG banner]({{BANNER_URL}})](https://jovemog-dev.github.io/GSG-Portfolio/)
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
-  </a>
-  <a href="./assets/easter-eggs/view.gif" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=jovemOG-Dev&label=Views&style=for-the-badge&color=blueviolet"
-        alt="GitHub Profile Views"/>
-  </a>
-  <a href="mailto:ogabriels.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Email-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"/>
-  </a>
-</div>
-
-
-<h3>
-  Welcome, adventurer!
-  <a href="./assets/easter-eggs/quoteSnail.gif">
-    <img src="./assets/easter-eggs/Hi2.gif" width="35" alt="Greeting"/>
-  </a>
-</h3>
-
-<p>
-  Based in São Paulo, I'm studying Systems Analysis and Development
-  at Senac and exploring full-stack development, software architecture,
-  and software quality through practical projects.
-</p>
-  
-
-<hr>
-
+<!-- ENCHIRIDION TITLE -->
 <p align="center">
   <picture>
     <source
@@ -44,18 +13,100 @@
   </picture>
 </p>
 
+<!-- DYNAMIC BANNER -->
+[![OG banner]({{BANNER_URL}})](https://jovemog-dev.github.io/GSG-Portfolio/)
+
+<!-- CONTACT -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+  </a>
+  <a href="./assets/easter-eggs/view.gif" target="_blank">
+    <img src="https://komarev.com/ghpvc/?username=jovemOG-Dev&label=Views&style=for-the-badge&color=blueviolet"
+         alt="GitHub Profile Views"/>
+  </a>
+  <a href="mailto:ogabriels.dev@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/-Email-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"/>
+  </a>
+</div>
+
 <p align="center">
   <em>A field guide to the craft of building software.</em>
 </p>
+
+<!-- INTRODUCTION -->
+<h2 align="left">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/enchiridion/headers/welcome-dark.svg"
+    />
+    <img
+      src="./assets/enchiridion/headers/welcome-light.svg"
+      width="220"
+      align="middle"
+      alt="Welcome, adventurer!"
+    />
+  </picture>
+  <a href="./assets/easter-eggs/quoteSnail.gif">
+    <img
+      src="./assets/easter-eggs/Hi2.gif"
+      height="24"
+      align="middle"
+      alt="Easter egg"
+    />
+  </a>
+</h2>
+
+<p>
+  Based in São Paulo, I'm studying Systems Analysis and Development
+  at Senac and exploring full-stack development, software architecture,
+  and software quality through practical projects.
+</p>
+
+<hr>
+
+<!-- CHAPTERS -->
+<h2>CHAPTERS</h2>
 
 
 <table>
 <tbody>
 <tr>
 <td rowspan="2" width="50%" valign="top">
-<h3>CHAPTER I · KNOW YOUR RUNES</h3>
-<p>The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity.</p>
-<p><sub>FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES</sub></p>
+<h3>
+  <img
+    src="./assets/enchiridion/inscriptions/chapters/chapter-i-heading-light.svg#gh-light-mode-only"
+    alt="CHAPTER I · KNOW YOUR RUNES"
+  />
+  <img
+    src="./assets/enchiridion/inscriptions/chapters/chapter-i-heading-dark.svg#gh-dark-mode-only"
+    alt="CHAPTER I · KNOW YOUR RUNES"
+  />
+</h3>
+
+<p>
+  <img
+    src="./assets/enchiridion/inscriptions/chapters/chapter-i-paragraph-light.svg#gh-light-mode-only"
+    alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
+  />
+  <img
+    src="./assets/enchiridion/inscriptions/chapters/chapter-i-paragraph-dark.svg#gh-dark-mode-only"
+    alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
+  />
+</p>
+
+<p>
+  <img
+    src="./assets/enchiridion/inscriptions/chapters/chapter-i-subscript-light.svg#gh-light-mode-only"
+    alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
+  />
+  <img
+    src="./assets/enchiridion/inscriptions/chapters/chapter-i-subscript-dark.svg#gh-dark-mode-only"
+    alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
+  />
+</p>
+
 <a href="./chapters/ch1/README.md">OPEN CHAPTER →</a>
 </td>
 <td valign="top">
@@ -95,36 +146,131 @@
   </picture>
 </p>
 
-<h2>⚔️ WEAPONS &amp; TOOLS</h2>
 
+<!-- THE ARMORY -->
+<h2>⚔️ THE ARMORY</h2>
 
-<p><sub><b>I · LANGUAGES</b></sub></p>
+<table
+  width="100%"
+  border="0"
+  cellpadding="14"
+  cellspacing="0"
+  style="border:0; border-collapse:collapse;"
+>
+<tbody>
+<tr>
+<td width="50%" valign="middle" style="border:0; padding:14px;">
 
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://www.w3.org/html/)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)](https://www.w3.org/css/)
+<img
+  align="left"
+  src="./assets/enchiridion/armory/demon-sword.svg"
+  height="165"
+  hspace="14"
+  alt="Demon Sword"
+/>
 
-<p><sub><b>II · FRAMEWORKS</b></sub></p>
+<h3>I · LANGUAGES</h3>
 
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)](https://angular.io/)
+<a href="https://www.java.com/">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+</a>
+<a href="https://www.typescriptlang.org/">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
+</a>
+<a href="https://www.w3.org/html/">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
+</a>
+<a href="https://www.w3.org/css/">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"/>
+</a>
 
-<p><sub><b>III · DATA &amp; STORAGE</b></sub></p>
+</td>
+<td width="50%" valign="middle" style="border:0; padding:14px;">
 
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![H2 Database](https://img.shields.io/badge/H2_Database-4479A1?style=flat&logo=h2database&logoColor=white)](https://www.h2database.com/)
+<img
+  align="left"
+  src="./assets/enchiridion/armory/golden-sword.svg"
+  height="165"
+  hspace="14"
+  alt="Golden Sword"
+/>
 
-<p><sub><b>IV · FIELD EQUIPMENT</b></sub></p>
+<h3>II · FRAMEWORKS</h3>
 
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)](https://www.postman.com/)
-[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)](https://swagger.io/)
-[![AWS Cloud](https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat&logo=icloud&logoColor=orange)](https://aws.amazon.com/)
+<a href="https://spring.io/projects/spring-boot">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
+</a>
+<a href="https://angular.io/">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle" style="border:0; padding:14px;">
+
+<img
+  align="left"
+  src="./assets/enchiridion/armory/finn-sword.svg"
+  height="165"
+  hspace="14"
+  alt="Finn Sword"
+/>
+
+<h3>III · DATA &amp; STORAGE</h3>
+
+<a href="https://www.mysql.com/">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
+</a>
+<a href="https://www.mongodb.com/">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB"/>
+</a>
+<a href="https://www.h2database.com/">
+  <img src="https://img.shields.io/badge/H2_Database-4479A1?style=flat&logo=h2database&logoColor=white" alt="H2 Database"/>
+</a>
+
+</td>
+<td width="50%" valign="middle" style="border:0; padding:14px;">
+
+<img
+  align="left"
+  src="./assets/enchiridion/armory/night-sword.svg"
+  height="165"
+  hspace="14"
+  alt="Night Sword"
+/>
+
+<h3>IV · FIELD EQUIPMENT</h3>
+
+<a href="https://git-scm.com/">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
+</a>
+<a href="https://github.com/">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://github.com/features/actions">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</a>
+<a href="https://www.postman.com/">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman"/>
+</a>
+<a href="https://swagger.io/">
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black" alt="Swagger"/>
+</a>
+<a href="https://aws.amazon.com/">
+  <img src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat&logo=amazonaws&logoColor=white" alt="AWS Cloud"/>
+</a>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+<br clear="all"/>
+
 
 
 <h2>SELECTED MISSIONS</h2>

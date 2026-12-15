@@ -1,16 +1,15 @@
 <!-- ENCHIRIDION TITLE -->
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./assets/enchiridion/headers/title-dark.svg"
-    />
-    <img
-      src="./assets/enchiridion/headers/title-light.svg"
-      width="880"
-      alt="The Enchiridion"
-    />
-  </picture>
+  <img
+    src="./assets/enchiridion/headers/title-light.svg#gh-light-mode-only"
+    width="880"
+    alt="The Enchiridion"
+  />
+  <img
+    src="./assets/enchiridion/headers/title-dark.svg#gh-dark-mode-only"
+    width="880"
+    alt="The Enchiridion"
+  />
 </p>
 
 <!-- DYNAMIC BANNER -->
@@ -36,18 +35,18 @@
 
 <!-- INTRODUCTION -->
 <h2 align="left">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./assets/enchiridion/headers/welcome-dark.svg"
-    />
-    <img
-      src="./assets/enchiridion/headers/welcome-light.svg"
-      width="220"
-      align="middle"
-      alt="Welcome, adventurer!"
-    />
-  </picture>
+  <img
+    src="./assets/enchiridion/headers/welcome-light.svg#gh-light-mode-only"
+    width="220"
+    align="middle"
+    alt="Welcome, adventurer!"
+  />
+  <img
+    src="./assets/enchiridion/headers/welcome-dark.svg#gh-dark-mode-only"
+    width="220"
+    align="middle"
+    alt="Welcome, adventurer!"
+  />
   <a href="./assets/easter-eggs/quoteSnail.gif">
     <img
       src="./assets/easter-eggs/Hi2.gif"
@@ -133,17 +132,16 @@
 </table>
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./assets/enchiridion/dividers/ornament-a01-dark.svg"
-    />
-    <img
-      src="./assets/enchiridion/dividers/ornament-a01-light.svg"
-      width="880"
-      alt="Ornamental divider"
-    />
-  </picture>
+  <img
+    src="./assets/enchiridion/dividers/ornament-a01-light.svg#gh-light-mode-only"
+    width="880"
+    alt="Ornamental divider"
+  />
+  <img
+    src="./assets/enchiridion/dividers/ornament-a01-dark.svg#gh-dark-mode-only"
+    width="880"
+    alt="Ornamental divider"
+  />
 </p>
 
 
@@ -295,17 +293,16 @@
 
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./assets/enchiridion/dividers/ornament-a01-dark.svg"
-    />
-    <img
-      src="./assets/enchiridion/dividers/ornament-a01-light.svg"
-      width="880"
-      alt="Ornamental divider"
-    />
-  </picture>
+  <img
+    src="./assets/enchiridion/dividers/ornament-a01-light.svg#gh-light-mode-only"
+    width="880"
+    alt="Ornamental divider"
+  />
+  <img
+    src="./assets/enchiridion/dividers/ornament-a01-dark.svg#gh-dark-mode-only"
+    width="880"
+    alt="Ornamental divider"
+  />
 </p>
 
 

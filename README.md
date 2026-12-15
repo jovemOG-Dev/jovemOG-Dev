@@ -1,10 +1,10 @@
-[![OG banner](./assets/banner-night.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
+[![OG banner](./assets/banners/banner-afternoon.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
 
 <div align="center">
   <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
   </a>
-  <a href="./assets/view.gif" target="_blank">
+  <a href="./assets/easter-eggs/view.gif" target="_blank">
     <img src="https://komarev.com/ghpvc/?username=jovemOG-Dev&label=Views&style=for-the-badge&color=blueviolet"
         alt="GitHub Profile Views"/>
   </a>
@@ -13,52 +13,121 @@
   </a>
 </div>
 
-<h3>Welcome! <a href="./assets/quoteSnail.gif"> <img src="./assets/Hi2.gif" width="35"></h3> </a>
+
+<h3>
+  Welcome, adventurer!
+  <a href="./assets/easter-eggs/quoteSnail.gif">
+    <img src="./assets/easter-eggs/Hi2.gif" width="35" alt="Greeting"/>
+  </a>
+</h3>
 
 <p>
-  I'm an aspiring Full Stack Developer currently focusing on mastering data structures, algorithms, and core web technologies. I thrive on collaborative projects where I can apply my knowledge in front-end, back-end, and cloud infrastructure to deliver impactful solutions.
+  Based in São Paulo, I'm studying Systems Analysis and Development
+  at Senac and exploring full-stack development, software architecture,
+  and software quality through practical projects.
+</p>
+  
+
+<hr>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/enchiridion/headers/title-dark.svg"
+    />
+    <img
+      src="./assets/enchiridion/headers/title-light.svg"
+      width="880"
+      alt="The Enchiridion"
+    />
+  </picture>
 </p>
 
-<div align="left">
-  <p>
-    📍 <b>Location:</b> São Paulo, Brasil<br>
-    🎓 <b>Education:</b> System Development Student at Senac<br>
-    🎯 <b>Focus:</b> Improving my command of Full Stack technologies and Software Architecture.
-  </p>
-  
-  ## ⚙️ Tech Stack
+<p align="center">
+  <em>A field guide to the craft of building software.</em>
+</p>
 
-<details>
-<summary>💻 Languages & Frameworks</summary>
-<br>
-  
+
+<table>
+<tbody>
+<tr>
+<td rowspan="2" width="50%" valign="top">
+<h3>CHAPTER I · KNOW YOUR RUNES</h3>
+<p>The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity.</p>
+<p><sub>FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES</sub></p>
+<a href="./chapters/ch1/README.md">OPEN CHAPTER →</a>
+</td>
+<td valign="top">
+<h3>CHAPTER II · THE BUILDER'S GUIDE</h3>
+<p>How software takes shape: architecture, APIs, data modeling, databases, design patterns, and infrastructure.</p>
+<a href="./chapters/ch2/README.md">OPEN CHAPTER →</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>CHAPTER III · THE DUNGEON CODEX</h3>
+<p>How we make software dependable: testing, quality, security, reliability, CI/CD, and maintainability.</p>
+<a href="./chapters/ch3/README.md">OPEN CHAPTER →</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>CHAPTER IV · MISSIONS &amp; ADVENTURES</h3>
+<p>Practical work in the field: projects, technical decisions, constraints, experiments, and lessons learned.</p>
+<a href="./chapters/ch4/README.md">OPEN CHAPTER →</a>
+</td>
+</tr>
+
+</table>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/enchiridion/dividers/ornament-a01-dark.svg"
+    />
+    <img
+      src="./assets/enchiridion/dividers/ornament-a01-light.svg"
+      width="880"
+      alt="Ornamental divider"
+    />
+  </picture>
+</p>
+
+<h2>⚔️ WEAPONS &amp; TOOLS</h2>
+
+
+<p><sub><b>I · LANGUAGES</b></sub></p>
+
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://www.w3.org/html/)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)](https://www.w3.org/css/)
+
+<p><sub><b>II · FRAMEWORKS</b></sub></p>
+
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)](https://angular.io/)
 
-</details>
+<p><sub><b>III · DATA &amp; STORAGE</b></sub></p>
 
-<details>
-<summary>🛠️ Databases & Tools</summary>
-<br>
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![H2 Database](https://img.shields.io/badge/H2_Database-4479A1?style=flat&logo=h2database&logoColor=white)](https://www.h2database.com/)
+
+<p><sub><b>IV · FIELD EQUIPMENT</b></sub></p>
 
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![H2 Database](https://img.shields.io/badge/H2_Database-4479A1?style=flat&logo=h2database&logoColor=white)](https://www.h2database.com/)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)](https://www.postman.com/)
 [![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)](https://swagger.io/)
 [![AWS Cloud](https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat&logo=icloud&logoColor=orange)](https://aws.amazon.com/)
 
-</details>
 
-## 📌 Pinned Repositories 
+<h2>SELECTED MISSIONS</h2>
 
 <a href="https://github.com/SenacOS/Roupas_Angular-PI">
   <picture>
@@ -79,7 +148,22 @@
 </a>
 
 
-## &#x1f4c8; GitHub Stats
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/enchiridion/dividers/ornament-a01-dark.svg"
+    />
+    <img
+      src="./assets/enchiridion/dividers/ornament-a01-light.svg"
+      width="880"
+      alt="Ornamental divider"
+    />
+  </picture>
+</p>
+
+
+<h2>ADVENTURER'S RECORD</h2>
 
 <a href="https://github.com/jovemOG-Dev?tab=repositories">
   <picture>
@@ -100,8 +184,8 @@
 </a>
 
 <div align="center">
-  <a href="./assets/quoteOG.png">
-    <img src="./assets/jake.png" style="width:22%">
+  <a href="./assets/easter-eggs/quoteOG.png">
+    <img src="./assets/characters/jake.png" style="width:22%">
   </a>
 </div>
 </div>

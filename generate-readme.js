@@ -13,11 +13,11 @@ const hour = now.getHours();
 let banner;
 
 if (hour >= 5 && hour <= 12) {
-  banner = "./assets/banner-day.gif";
+  banner = "./assets/banners/banner-day.gif";
 } else if (hour >= 13 && hour <= 18) {
-  banner = "./assets/banner-afternoon.gif";
+  banner = "./assets/banners/banner-afternoon.gif";
 } else {
-  banner = "./assets/banner-night.gif";
+  banner = "./assets/banners/banner-night.gif";
 }
 
 const output = template.replace("{{BANNER_URL}}", banner);

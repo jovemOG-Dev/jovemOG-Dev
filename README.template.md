@@ -68,16 +68,17 @@
 
 <!-- CHAPTERS -->
 <h2 align="left">
-  <img
-    src="./assets/enchiridion/headers/chapters-title-light.svg#gh-light-mode-only"
-    width="720"
-    alt="CHAPTERS"
-  />
-  <img
-    src="./assets/enchiridion/headers/chapters-title-dark.svg#gh-dark-mode-only"
-    width="720"
-    alt="CHAPTERS"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/enchiridion/headers/chapters-title-dark.svg"
+    />
+    <img
+      src="./assets/enchiridion/headers/chapters-title-light.svg"
+      width="720"
+      alt="CHAPTERS"
+    />
+  </picture>
 </h2>
 
 <table>
@@ -88,52 +89,60 @@
   <!-- CHAPTER I · KNOW YOUR RUNES -->
   <h3>
     <a href="./chapters/ch1/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-heading-light.svg#gh-light-mode-only"
-        alt="CHAPTER I · KNOW YOUR RUNES"
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-heading-dark.svg#gh-dark-mode-only"
-        alt="CHAPTER I · KNOW YOUR RUNES"
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-heading-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-heading-light.svg"
+          alt="CHAPTER I · KNOW YOUR RUNES"
+        />
+      </picture>
     </a>
   </h3>
 
   <p>
     <a href="./chapters/ch1/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-paragraph-light.svg#gh-light-mode-only"
-        alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-paragraph-dark.svg#gh-dark-mode-only"
-        alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-paragraph-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-paragraph-light.svg"
+          alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
+        />
+      </picture>
     </a>
   </p>
 
   <p>
     <a href="./chapters/ch1/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-subscript-light.svg#gh-light-mode-only"
-        alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-subscript-dark.svg#gh-dark-mode-only"
-        alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-subscript-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-subscript-light.svg"
+          alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
+        />
+      </picture>
     </a>
   </p>
 
   <a href="./chapters/ch1/README.md">
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
-      alt="OPEN CHAPTER →"
-    />
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
-      alt="OPEN CHAPTER →"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg"
+      />
+      <img
+        src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg"
+        alt="OPEN CHAPTER →"
+      />
+    </picture>
   </a>
 
 </td>
@@ -143,39 +152,45 @@
   <!-- CHAPTER II · THE BUILDER'S GUIDE -->
   <h3>
     <a href="./chapters/ch2/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-heading-light.svg#gh-light-mode-only"
-        alt="CHAPTER II · THE BUILDER'S GUIDE"
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-heading-dark.svg#gh-dark-mode-only"
-        alt="CHAPTER II · THE BUILDER'S GUIDE"
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-heading-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-heading-light.svg"
+          alt="CHAPTER II · THE BUILDER'S GUIDE"
+        />
+      </picture>
     </a>
   </h3>
 
   <p>
     <a href="./chapters/ch2/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-paragraph-light.svg#gh-light-mode-only"
-        alt="How software takes shape: architecture, APIs, data modeling, databases, design patterns, and infrastructure."
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-paragraph-dark.svg#gh-dark-mode-only"
-        alt="How software takes shape: architecture, APIs, data modeling, databases, design patterns, and infrastructure."
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-paragraph-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-paragraph-light.svg"
+          alt="How software takes shape: architecture, APIs, data modeling, databases, design patterns, and infrastructure."
+        />
+      </picture>
     </a>
   </p>
 
   <a href="./chapters/ch2/README.md">
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
-      alt="OPEN CHAPTER →"
-    />
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
-      alt="OPEN CHAPTER →"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg"
+      />
+      <img
+        src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg"
+        alt="OPEN CHAPTER →"
+      />
+    </picture>
   </a>
 
 </td>
@@ -187,39 +202,45 @@
   <!-- CHAPTER III · THE DUNGEON CODEX -->
   <h3>
     <a href="./chapters/ch3/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-heading-light.svg#gh-light-mode-only"
-        alt="CHAPTER III · THE DUNGEON CODEX"
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-heading-dark.svg#gh-dark-mode-only"
-        alt="CHAPTER III · THE DUNGEON CODEX"
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-heading-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-heading-light.svg"
+          alt="CHAPTER III · THE DUNGEON CODEX"
+        />
+      </picture>
     </a>
   </h3>
 
   <p>
     <a href="./chapters/ch3/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-paragraph-light.svg#gh-light-mode-only"
-        alt="How we make software dependable: testing, quality, security, reliability, CI/CD, and maintainability."
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-paragraph-dark.svg#gh-dark-mode-only"
-        alt="How we make software dependable: testing, quality, security, reliability, CI/CD, and maintainability."
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-paragraph-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-paragraph-light.svg"
+          alt="How we make software dependable: testing, quality, security, reliability, CI/CD, and maintainability."
+        />
+      </picture>
     </a>
   </p>
 
   <a href="./chapters/ch3/README.md">
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
-      alt="OPEN CHAPTER →"
-    />
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
-      alt="OPEN CHAPTER →"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg"
+      />
+      <img
+        src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg"
+        alt="OPEN CHAPTER →"
+      />
+    </picture>
   </a>
 
 </td>
@@ -231,39 +252,45 @@
   <!-- CHAPTER IV · MISSIONS & ADVENTURES -->
   <h3>
     <a href="./chapters/ch4/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-heading-light.svg#gh-light-mode-only"
-        alt="CHAPTER IV · MISSIONS & ADVENTURES"
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-heading-dark.svg#gh-dark-mode-only"
-        alt="CHAPTER IV · MISSIONS & ADVENTURES"
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-heading-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-heading-light.svg"
+          alt="CHAPTER IV · MISSIONS & ADVENTURES"
+        />
+      </picture>
     </a>
   </h3>
 
   <p>
     <a href="./chapters/ch4/README.md">
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-paragraph-light.svg#gh-light-mode-only"
-        alt="Practical work in the field: projects, technical decisions, constraints, experiments, and lessons learned."
-      />
-      <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-paragraph-dark.svg#gh-dark-mode-only"
-        alt="Practical work in the field: projects, technical decisions, constraints, experiments, and lessons learned."
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-paragraph-dark.svg"
+        />
+        <img
+          src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-paragraph-light.svg"
+          alt="Practical work in the field: projects, technical decisions, constraints, experiments, and lessons learned."
+        />
+      </picture>
     </a>
   </p>
 
   <a href="./chapters/ch4/README.md">
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
-      alt="OPEN CHAPTER →"
-    />
-    <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
-      alt="OPEN CHAPTER →"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg"
+      />
+      <img
+        src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg"
+        alt="OPEN CHAPTER →"
+      />
+    </picture>
   </a>
 
 </td>
@@ -476,5 +503,3 @@
   </a>
 </div>
 </div>
-
-

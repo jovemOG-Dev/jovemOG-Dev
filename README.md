@@ -465,23 +465,39 @@
   />
 </p>
 
+<table
+  width="100%"
+  border="0"
+  cellpadding="10"
+  cellspacing="0"
+>
+<tbody>
+<tr>
+<td width="50%" align="center" valign="middle">
+
 <a href="https://github.com/SenacOS/Roupas_Angular-PI">
   <picture>
     <source media="(prefers-color-scheme: dark)" 
             srcset="https://github-readme-stats-six-sigma-41.vercel.app/api/pin/?username=SenacOS&repo=Roupas_Angular-PI&bg_color=1A2B34&title_color=00CCFF&text_color=c9cacc&icon_color=00CCFF&show_icons=true&border_radius=15&border_color=79E6D9"/>
-    <img align="left" style="margin:1rem 0.5rem" 
-         src="https://github-readme-stats-six-sigma-41.vercel.app/api/pin/?username=SenacOS&repo=Roupas_Angular-PI&bg_color=E0F7FA&title_color=00BCD4&text_color=000000&icon_color=00BCD4&show_icons=true&border_radius=15&border_color=79E6D9"/>
+    <img src="https://github-readme-stats-six-sigma-41.vercel.app/api/pin/?username=SenacOS&repo=Roupas_Angular-PI&bg_color=E0F7FA&title_color=00BCD4&text_color=000000&icon_color=00BCD4&show_icons=true&border_radius=15&border_color=79E6D9" alt="Roupas_Angular-PI"/>
   </picture>
 </a>
+
+</td>
+<td width="50%" align="center" valign="middle">
 
 <a href="https://github.com/jovemOG-Dev/BR-Turismo">
   <picture>
     <source media="(prefers-color-scheme: dark)" 
             srcset="https://github-readme-stats-six-sigma-41.vercel.app/api/pin?username=jovemOG-Dev&repo=BR-Turismo&title_color=FAEC1F&text_color=c9cacc&icon_color=FAEC1F&bg_color=454509&border_color=FFB000&border_radius=15"/>
-    <img align="center" style="margin:0.5rem" 
-         src="https://github-readme-stats-six-sigma-41.vercel.app/api/pin?username=jovemOG-Dev&repo=BR-Turismo&title_color=FFB300&text_color=000000&icon_color=FFB300&bg_color=FFF9C4&border_color=FFB000&border_radius=15"/>
+    <img src="https://github-readme-stats-six-sigma-41.vercel.app/api/pin?username=jovemOG-Dev&repo=BR-Turismo&title_color=FFB300&text_color=000000&icon_color=FFB300&bg_color=FFF9C4&border_color=FFB000&border_radius=15" alt="BR-Turismo"/>
   </picture>
 </a>
+
+</td>
+</tr>
+</tbody>
+</table>
 
 <br clear="all"/>
 

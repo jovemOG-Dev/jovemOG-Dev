@@ -340,7 +340,7 @@
 <img
   align="left"
   src="./assets/enchiridion/armory/demon-sword.svg"
-  height="190"
+  height="200"
   hspace="20"
   vspace="10"
   alt="Demon Sword"
@@ -393,7 +393,7 @@
 <img
   align="left"
   src="./assets/enchiridion/armory/finn-sword.svg"
-  height="190"
+  height="200"
   hspace="20"
   vspace="10"
   alt="Finn Sword"

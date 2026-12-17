@@ -30,7 +30,16 @@
 </div>
 
 <p align="center">
-  <em>A field guide to the craft of building software.</em>
+  <img
+    src="./assets/enchiridion/inscriptions/introduction/tagline-light.svg#gh-light-mode-only"
+    alt="“A field guide to the craft of building software.”"
+    width="268"
+  />
+  <img
+    src="./assets/enchiridion/inscriptions/introduction/tagline-dark.svg#gh-dark-mode-only"
+    alt="“A field guide to the craft of building software.”"
+    width="268"
+  />
 </p>
 
 <!-- INTRODUCTION -->
@@ -57,11 +66,16 @@
   </a>
 </p>
 
-<p>
-  Based in São Paulo, I'm studying Systems Analysis and Development
-  at Senac and exploring full-stack development, software architecture,
-  and software quality through practical projects.
-</p>
+<img
+  src="./assets/enchiridion/inscriptions/introduction/profile-summary-light.svg#gh-light-mode-only"
+  alt="I'm an aspiring full-stack developer building practical experience across the software stack. Through hands-on projects, I explore front-end and back-end development, strengthen my foundations in algorithms and data structures, and deepen my understanding of modern web technologies, software architecture, and quality."
+  width="802"
+/>
+<img
+  src="./assets/enchiridion/inscriptions/introduction/profile-summary-dark.svg#gh-dark-mode-only"
+  alt="I'm an aspiring full-stack developer building practical experience across the software stack. Through hands-on projects, I explore front-end and back-end development, strengthen my foundations in algorithms and data structures, and deepen my understanding of modern web technologies, software architecture, and quality."
+  width="802"
+/>
 
 <br>
 
@@ -351,7 +365,7 @@
 </a>
 
 </td>
-<td width="50%" valign="middle" style="border:0; padding:14px;">
+<td width="50%" valign="middle" style="border:0; padding:24px;">
 
 <img
   align="left"

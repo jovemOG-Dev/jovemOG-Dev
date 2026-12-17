@@ -59,7 +59,7 @@
   <a href="./assets/easter-eggs/quoteSnail.gif">
     <img
       src="./assets/easter-eggs/Hi2.gif"
-      height="21"
+      height="23"
       align="middle"
       alt="Easter egg"
     />

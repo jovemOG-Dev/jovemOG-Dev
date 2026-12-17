@@ -83,12 +83,12 @@
 <p align="left">
   <img
     src="./assets/enchiridion/headers/chapters-title-light.svg#gh-light-mode-only"
-    width="650"
+    width="600"
     alt="CHAPTERS"
   />
   <img
     src="./assets/enchiridion/headers/chapters-title-dark.svg#gh-dark-mode-only"
-    width="650"
+    width="600"
     alt="CHAPTERS"
   />
 </p>
@@ -317,12 +317,12 @@
 <p align="left">
   <img
     src="./assets/enchiridion/headers/armory-title-light.svg#gh-light-mode-only"
-    width="650"
+    width="600"
     alt="THE ARMORY"
   />
   <img
     src="./assets/enchiridion/headers/armory-title-dark.svg#gh-dark-mode-only"
-    width="650"
+    width="600"
     alt="THE ARMORY"
   />
 </p>
@@ -330,19 +330,19 @@
 <table
   width="100%"
   border="0"
-  cellpadding="14"
+  cellpadding="20"
   cellspacing="0"
-  style="border:0; border-collapse:collapse;"
 >
 <tbody>
 <tr>
-<td width="50%" valign="middle" style="border:0; padding:14px;">
+<td width="50%" valign="middle">
 
 <img
   align="left"
   src="./assets/enchiridion/armory/demon-sword.svg"
   height="190"
-  hspace="14"
+  hspace="20"
+  vspace="10"
   alt="Demon Sword"
 />
 
@@ -365,13 +365,14 @@
 </a>
 
 </td>
-<td width="50%" valign="middle" style="border:0; padding:24px;">
+<td width="50%" valign="middle">
 
 <img
   align="left"
   src="./assets/enchiridion/armory/golden-sword.svg"
   height="190"
-  hspace="14"
+  hspace="20"
+  vspace="10"
   alt="Golden Sword"
 />
 
@@ -387,13 +388,14 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle" style="border:0; padding:14px;">
+<td width="50%" valign="middle">
 
 <img
   align="left"
   src="./assets/enchiridion/armory/finn-sword.svg"
   height="190"
-  hspace="14"
+  hspace="20"
+  vspace="10"
   alt="Finn Sword"
 />
 
@@ -410,13 +412,14 @@
 </a>
 
 </td>
-<td width="50%" valign="middle" style="border:0; padding:14px;">
+<td width="50%" valign="middle">
 
 <img
   align="left"
   src="./assets/enchiridion/armory/night-sword.svg"
   height="190"
-  hspace="14"
+  hspace="20"
+  vspace="10"
   alt="Night Sword"
 />
 
@@ -452,12 +455,12 @@
 <p align="left">
   <img
     src="./assets/enchiridion/headers/missions-board-title-light.svg#gh-light-mode-only"
-    width="650"
+    width="600"
     alt="MISSIONS BOARD"
   />
   <img
     src="./assets/enchiridion/headers/missions-board-title-dark.svg#gh-dark-mode-only"
-    width="650"
+    width="600"
     alt="MISSIONS BOARD"
   />
 </p>

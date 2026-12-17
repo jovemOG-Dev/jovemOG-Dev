@@ -13,7 +13,7 @@
 </p>
 
 <!-- DYNAMIC BANNER -->
-[![OG banner](./assets/banners/banner-afternoon.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
+[![OG banner](./assets/banners/banner-day.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
 
 <!-- CONTACT -->
 <div align="center">
@@ -34,7 +34,7 @@
 </p>
 
 <!-- INTRODUCTION -->
-<h2 align="left">
+<p align="left">
   <img
     src="./assets/enchiridion/headers/welcome-light.svg#gh-light-mode-only"
     width="220"
@@ -55,7 +55,7 @@
       alt="Easter egg"
     />
   </a>
-</h2>
+</p>
 
 <p>
   Based in São Paulo, I'm studying Systems Analysis and Development
@@ -63,23 +63,21 @@
   and software quality through practical projects.
 </p>
 
-<hr>
-
-
+<br>
 
 <!-- CHAPTERS -->
-<h2 align="left">
+<p align="left">
   <img
     src="./assets/enchiridion/headers/chapters-title-light.svg#gh-light-mode-only"
-    width="720"
+    width="650"
     alt="CHAPTERS"
   />
   <img
     src="./assets/enchiridion/headers/chapters-title-dark.svg#gh-dark-mode-only"
-    width="720"
+    width="650"
     alt="CHAPTERS"
   />
-</h2>
+</p>
 
 <table>
 <tbody>
@@ -299,21 +297,21 @@
 </tbody>
 </table>
 
-
+<br>
 
 <!-- THE ARMORY -->
-<h2 align="left">
+<p align="left">
   <img
     src="./assets/enchiridion/headers/armory-title-light.svg#gh-light-mode-only"
-    width="720"
+    width="650"
     alt="THE ARMORY"
   />
   <img
     src="./assets/enchiridion/headers/armory-title-dark.svg#gh-dark-mode-only"
-    width="720"
+    width="650"
     alt="THE ARMORY"
   />
-</h2>
+</p>
 
 <table
   width="100%"
@@ -329,7 +327,7 @@
 <img
   align="left"
   src="./assets/enchiridion/armory/demon-sword.svg"
-  height="165"
+  height="190"
   hspace="14"
   alt="Demon Sword"
 />
@@ -358,7 +356,7 @@
 <img
   align="left"
   src="./assets/enchiridion/armory/golden-sword.svg"
-  height="165"
+  height="190"
   hspace="14"
   alt="Golden Sword"
 />
@@ -380,7 +378,7 @@
 <img
   align="left"
   src="./assets/enchiridion/armory/finn-sword.svg"
-  height="165"
+  height="190"
   hspace="14"
   alt="Finn Sword"
 />
@@ -403,7 +401,7 @@
 <img
   align="left"
   src="./assets/enchiridion/armory/night-sword.svg"
-  height="165"
+  height="190"
   hspace="14"
   alt="Night Sword"
 />
@@ -436,18 +434,19 @@
 
 <br clear="all"/>
 
-<h2 align="left">
+<!-- MISSIONS BOARD -->
+<p align="left">
   <img
     src="./assets/enchiridion/headers/missions-board-title-light.svg#gh-light-mode-only"
-    width="720"
+    width="650"
     alt="MISSIONS BOARD"
   />
   <img
     src="./assets/enchiridion/headers/missions-board-title-dark.svg#gh-dark-mode-only"
-    width="720"
+    width="650"
     alt="MISSIONS BOARD"
   />
-</h2>
+</p>
 
 <a href="https://github.com/SenacOS/Roupas_Angular-PI">
   <picture>
@@ -467,7 +466,10 @@
   </picture>
 </a>
 
-<h2 align="left">
+<br clear="all"/>
+
+<!-- ADVENTURER'S RECORD -->
+<p align="left">
   <img
     src="./assets/enchiridion/headers/adventurers-record-title-light.svg#gh-light-mode-only"
     width="720"
@@ -478,7 +480,7 @@
     width="720"
     alt="ADVENTURER'S RECORD"
   />
-</h2>
+</p>
 
 <a href="https://github.com/jovemOG-Dev?tab=repositories">
   <picture>

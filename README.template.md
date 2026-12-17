@@ -43,7 +43,7 @@
 </p>
 
 <!-- INTRODUCTION -->
-<p align="left">
+<h2 align="left">
   <img
     src="./assets/enchiridion/headers/welcome-light.svg#gh-light-mode-only"
     width="220"
@@ -59,12 +59,12 @@
   <a href="./assets/easter-eggs/quoteSnail.gif">
     <img
       src="./assets/easter-eggs/Hi2.gif"
-      height="24"
+      height="21"
       align="middle"
       alt="Easter egg"
     />
   </a>
-</p>
+</h2>
 
 <img
   src="./assets/enchiridion/inscriptions/introduction/profile-summary-light.svg#gh-light-mode-only"

@@ -18,14 +18,14 @@
 <!-- CONTACT -->
 <div align="center">
   <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+    <img src="./assets/enchiridion/badges/linkedin-badge.svg" width="115" align="middle" alt="LinkedIn · Gabriel Silva Gomes"/>
   </a>
   <a href="./assets/easter-eggs/view.gif" target="_blank">
     <img src="https://komarev.com/ghpvc/?username=jovemOG-Dev&label=Views&style=for-the-badge&color=blueviolet"
-         alt="GitHub Profile Views"/>
+         align="middle" alt="GitHub Profile Views"/>
   </a>
   <a href="mailto:ogabriels.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Email-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"/>
+    <img src="./assets/enchiridion/badges/email-badge.svg" width="115" align="middle" alt="Email · ogabriels.dev@gmail.com"/>
   </a>
 </div>
 
@@ -505,12 +505,12 @@
 <p align="left">
   <img
     src="./assets/enchiridion/headers/adventurers-record-title-light.svg#gh-light-mode-only"
-    width="720"
+    width="600"
     alt="ADVENTURER'S RECORD"
   />
   <img
     src="./assets/enchiridion/headers/adventurers-record-title-dark.svg#gh-dark-mode-only"
-    width="720"
+    width="600"
     alt="ADVENTURER'S RECORD"
   />
 </p>

@@ -1,42 +1,42 @@
 <!-- ENCHIRIDION TITLE -->
 <p align="center">
   <img
-    src="./assets/enchiridion/headers/title-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/headers/title-light.svg#gh-light-mode-only"
     width="880"
     alt="The Enchiridion"
   />
   <img
-    src="./assets/enchiridion/headers/title-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/headers/title-dark.svg#gh-dark-mode-only"
     width="880"
     alt="The Enchiridion"
   />
 </p>
 
 <!-- DYNAMIC BANNER -->
-[![OG banner](./assets/banners/banner-day.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
+[![OG banner](./assets/enchiridion/table-of-contents/banners/banner-afternoon.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
 
 <!-- CONTACT -->
 <div align="center">
   <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="blank">
-    <img src="./assets/enchiridion/badges/linkedin-badge.svg" width="115" align="middle" alt="LinkedIn · Gabriel Silva Gomes"/>
+    <img src="./assets/enchiridion/table-of-contents/badges/linkedin-badge.svg" width="115" align="middle" alt="LinkedIn · Gabriel Silva Gomes"/>
   </a>
-  <a href="./assets/easter-eggs/view.gif" target="_blank">
+  <a href="./assets/enchiridion/table-of-contents/decorations/easter-eggs/view.gif" target="_blank">
     <img src="https://komarev.com/ghpvc/?username=jovemOG-Dev&label=Views&style=for-the-badge&color=blueviolet"
          align="middle" alt="GitHub Profile Views"/>
   </a>
   <a href="mailto:ogabriels.dev@gmail.com" target="_blank">
-    <img src="./assets/enchiridion/badges/email-badge.svg" width="115" align="middle" alt="Email · ogabriels.dev@gmail.com"/>
+    <img src="./assets/enchiridion/table-of-contents/badges/email-badge.svg" width="115" align="middle" alt="Email · ogabriels.dev@gmail.com"/>
   </a>
 </div>
 
 <p align="center">
   <img
-    src="./assets/enchiridion/inscriptions/introduction/tagline-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/introduction/tagline-light.svg#gh-light-mode-only"
     alt="“A field guide to the craft of building software.”"
     width="268"
   />
   <img
-    src="./assets/enchiridion/inscriptions/introduction/tagline-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/introduction/tagline-dark.svg#gh-dark-mode-only"
     alt="“A field guide to the craft of building software.”"
     width="268"
   />
@@ -45,20 +45,20 @@
 <!-- INTRODUCTION -->
 <h2 align="left">
   <img
-    src="./assets/enchiridion/headers/welcome-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/headers/welcome-light.svg#gh-light-mode-only"
     width="220"
     align="middle"
     alt="Welcome, adventurer!"
   />
   <img
-    src="./assets/enchiridion/headers/welcome-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/headers/welcome-dark.svg#gh-dark-mode-only"
     width="220"
     align="middle"
     alt="Welcome, adventurer!"
   />
-  <a href="./assets/easter-eggs/quoteSnail.gif">
+  <a href="./assets/enchiridion/table-of-contents/decorations/easter-eggs/quoteSnail.gif">
     <img
-      src="./assets/easter-eggs/Hi2.gif"
+      src="./assets/enchiridion/table-of-contents/decorations/easter-eggs/Hi2.gif"
       height="23"
       align="middle"
       alt="Easter egg"
@@ -67,12 +67,12 @@
 </h2>
 
 <img
-  src="./assets/enchiridion/inscriptions/introduction/profile-summary-light.svg#gh-light-mode-only"
+  src="./assets/enchiridion/table-of-contents/introduction/profile-summary-light.svg#gh-light-mode-only"
   alt="I'm an aspiring full-stack developer building practical experience across the software stack. Through hands-on projects, I explore front-end and back-end development, strengthen my foundations in algorithms and data structures, and deepen my understanding of modern web technologies, software architecture, and quality."
   width="802"
 />
 <img
-  src="./assets/enchiridion/inscriptions/introduction/profile-summary-dark.svg#gh-dark-mode-only"
+  src="./assets/enchiridion/table-of-contents/introduction/profile-summary-dark.svg#gh-dark-mode-only"
   alt="I'm an aspiring full-stack developer building practical experience across the software stack. Through hands-on projects, I explore front-end and back-end development, strengthen my foundations in algorithms and data structures, and deepen my understanding of modern web technologies, software architecture, and quality."
   width="802"
 />
@@ -82,12 +82,12 @@
 <!-- CHAPTERS -->
 <p align="left">
   <img
-    src="./assets/enchiridion/headers/chapters-title-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/chapters/chapters-title-light.svg#gh-light-mode-only"
     width="600"
     alt="CHAPTERS"
   />
   <img
-    src="./assets/enchiridion/headers/chapters-title-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/chapters/chapters-title-dark.svg#gh-dark-mode-only"
     width="600"
     alt="CHAPTERS"
   />
@@ -102,13 +102,13 @@
   <h3>
     <a href="./chapters/ch1/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-heading-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch1/chapter-i-heading-light.svg#gh-light-mode-only"
         alt="CHAPTER I · KNOW YOUR RUNES"
       />
     </a>
     <a href="./chapters/ch1/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-heading-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch1/chapter-i-heading-dark.svg#gh-dark-mode-only"
         alt="CHAPTER I · KNOW YOUR RUNES"
       />
     </a>
@@ -117,13 +117,13 @@
   <p>
     <a href="./chapters/ch1/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-paragraph-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch1/chapter-i-paragraph-light.svg#gh-light-mode-only"
         alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
       />
     </a>
     <a href="./chapters/ch1/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-paragraph-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch1/chapter-i-paragraph-dark.svg#gh-dark-mode-only"
         alt="The foundations beneath the code: computational thinking, logic, algorithms, data structures, programming paradigms, and complexity."
       />
     </a>
@@ -132,13 +132,13 @@
   <p>
     <a href="./chapters/ch1/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-subscript-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch1/chapter-i-subscript-light.svg#gh-light-mode-only"
         alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
       />
     </a>
     <a href="./chapters/ch1/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch1/chapter-i-subscript-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch1/chapter-i-subscript-dark.svg#gh-dark-mode-only"
         alt="FOUNDATIONS · LOGIC · ALGORITHMS · DATA STRUCTURES"
       />
     </a>
@@ -146,13 +146,13 @@
 
   <a href="./chapters/ch1/README.md#gh-light-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-light.svg#gh-light-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
   <a href="./chapters/ch1/README.md#gh-dark-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-dark.svg#gh-dark-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
@@ -165,13 +165,13 @@
   <h3>
     <a href="./chapters/ch2/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-heading-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch2/chapter-ii-heading-light.svg#gh-light-mode-only"
         alt="CHAPTER II · THE BUILDER'S GUIDE"
       />
     </a>
     <a href="./chapters/ch2/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-heading-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch2/chapter-ii-heading-dark.svg#gh-dark-mode-only"
         alt="CHAPTER II · THE BUILDER'S GUIDE"
       />
     </a>
@@ -180,13 +180,13 @@
   <p>
     <a href="./chapters/ch2/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-paragraph-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch2/chapter-ii-paragraph-light.svg#gh-light-mode-only"
         alt="How software takes shape: architecture, APIs, data modeling, databases, design patterns, and infrastructure."
       />
     </a>
     <a href="./chapters/ch2/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch2/chapter-ii-paragraph-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch2/chapter-ii-paragraph-dark.svg#gh-dark-mode-only"
         alt="How software takes shape: architecture, APIs, data modeling, databases, design patterns, and infrastructure."
       />
     </a>
@@ -194,13 +194,13 @@
 
   <a href="./chapters/ch2/README.md#gh-light-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-light.svg#gh-light-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
   <a href="./chapters/ch2/README.md#gh-dark-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-dark.svg#gh-dark-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
@@ -215,13 +215,13 @@
   <h3>
     <a href="./chapters/ch3/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-heading-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch3/chapter-iii-heading-light.svg#gh-light-mode-only"
         alt="CHAPTER III · THE DUNGEON CODEX"
       />
     </a>
     <a href="./chapters/ch3/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-heading-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch3/chapter-iii-heading-dark.svg#gh-dark-mode-only"
         alt="CHAPTER III · THE DUNGEON CODEX"
       />
     </a>
@@ -230,13 +230,13 @@
   <p>
     <a href="./chapters/ch3/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-paragraph-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch3/chapter-iii-paragraph-light.svg#gh-light-mode-only"
         alt="How we make software dependable: testing, quality, security, reliability, CI/CD, and maintainability."
       />
     </a>
     <a href="./chapters/ch3/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch3/chapter-iii-paragraph-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch3/chapter-iii-paragraph-dark.svg#gh-dark-mode-only"
         alt="How we make software dependable: testing, quality, security, reliability, CI/CD, and maintainability."
       />
     </a>
@@ -244,13 +244,13 @@
 
   <a href="./chapters/ch3/README.md#gh-light-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-light.svg#gh-light-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
   <a href="./chapters/ch3/README.md#gh-dark-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-dark.svg#gh-dark-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
@@ -265,13 +265,13 @@
   <h3>
     <a href="./chapters/ch4/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-heading-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch4/chapter-iv-heading-light.svg#gh-light-mode-only"
         alt="CHAPTER IV · MISSIONS & ADVENTURES"
       />
     </a>
     <a href="./chapters/ch4/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-heading-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch4/chapter-iv-heading-dark.svg#gh-dark-mode-only"
         alt="CHAPTER IV · MISSIONS & ADVENTURES"
       />
     </a>
@@ -280,13 +280,13 @@
   <p>
     <a href="./chapters/ch4/README.md#gh-light-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-paragraph-light.svg#gh-light-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch4/chapter-iv-paragraph-light.svg#gh-light-mode-only"
         alt="Practical work in the field: projects, technical decisions, constraints, experiments, and lessons learned."
       />
     </a>
     <a href="./chapters/ch4/README.md#gh-dark-mode-only">
       <img
-        src="./assets/enchiridion/inscriptions/chapters/ch4/chapter-iv-paragraph-dark.svg#gh-dark-mode-only"
+        src="./assets/enchiridion/table-of-contents/chapters/ch4/chapter-iv-paragraph-dark.svg#gh-dark-mode-only"
         alt="Practical work in the field: projects, technical decisions, constraints, experiments, and lessons learned."
       />
     </a>
@@ -294,13 +294,13 @@
 
   <a href="./chapters/ch4/README.md#gh-light-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-light.svg#gh-light-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-light.svg#gh-light-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
   <a href="./chapters/ch4/README.md#gh-dark-mode-only">
     <img
-      src="./assets/enchiridion/inscriptions/chapters/open-chapter-dark.svg#gh-dark-mode-only"
+      src="./assets/enchiridion/table-of-contents/chapters/shared/open-chapter-dark.svg#gh-dark-mode-only"
       alt="OPEN CHAPTER →"
     />
   </a>
@@ -316,12 +316,12 @@
 <!-- THE ARMORY -->
 <p align="left">
   <img
-    src="./assets/enchiridion/headers/armory-title-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/headers/armory-title-light.svg#gh-light-mode-only"
     width="600"
     alt="THE ARMORY"
   />
   <img
-    src="./assets/enchiridion/headers/armory-title-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/headers/armory-title-dark.svg#gh-dark-mode-only"
     width="600"
     alt="THE ARMORY"
   />
@@ -339,7 +339,7 @@
 
 <img
   align="left"
-  src="./assets/enchiridion/armory/demon-sword.svg"
+  src="./assets/enchiridion/table-of-contents/armory/demon-sword.svg"
   height="200"
   hspace="20"
   vspace="10"
@@ -369,7 +369,7 @@
 
 <img
   align="left"
-  src="./assets/enchiridion/armory/golden-sword.svg"
+  src="./assets/enchiridion/table-of-contents/armory/golden-sword.svg"
   height="190"
   hspace="20"
   vspace="10"
@@ -392,7 +392,7 @@
 
 <img
   align="left"
-  src="./assets/enchiridion/armory/finn-sword.svg"
+  src="./assets/enchiridion/table-of-contents/armory/finn-sword.svg"
   height="200"
   hspace="20"
   vspace="10"
@@ -416,7 +416,7 @@
 
 <img
   align="left"
-  src="./assets/enchiridion/armory/night-sword.svg"
+  src="./assets/enchiridion/table-of-contents/armory/night-sword.svg"
   height="190"
   hspace="20"
   vspace="10"
@@ -454,12 +454,12 @@
 <!-- MISSIONS BOARD -->
 <p align="left">
   <img
-    src="./assets/enchiridion/headers/missions-board-title-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/missions-board/missions-board-title-light.svg#gh-light-mode-only"
     width="600"
     alt="MISSIONS BOARD"
   />
   <img
-    src="./assets/enchiridion/headers/missions-board-title-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/missions-board/missions-board-title-dark.svg#gh-dark-mode-only"
     width="600"
     alt="MISSIONS BOARD"
   />
@@ -504,12 +504,12 @@
 <!-- ADVENTURER'S RECORD -->
 <p align="left">
   <img
-    src="./assets/enchiridion/headers/adventurers-record-title-light.svg#gh-light-mode-only"
+    src="./assets/enchiridion/table-of-contents/adventurers-record/adventurers-record-title-light.svg#gh-light-mode-only"
     width="600"
     alt="ADVENTURER'S RECORD"
   />
   <img
-    src="./assets/enchiridion/headers/adventurers-record-title-dark.svg#gh-dark-mode-only"
+    src="./assets/enchiridion/table-of-contents/adventurers-record/adventurers-record-title-dark.svg#gh-dark-mode-only"
     width="600"
     alt="ADVENTURER'S RECORD"
   />
@@ -534,8 +534,8 @@
 </a>
 
 <div align="center">
-  <a href="./assets/easter-eggs/quoteOG.png">
-    <img src="./assets/characters/jake.png" style="width:22%">
+  <a href="./assets/enchiridion/table-of-contents/decorations/easter-eggs/quoteOG.png">
+    <img src="./assets/enchiridion/table-of-contents/decorations/characters/jake.png" style="width:22%">
   </a>
 </div>
 </div>

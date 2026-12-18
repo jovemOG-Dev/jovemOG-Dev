@@ -3,7 +3,7 @@
 
 *Every system tells a story. These are the challenges, decisions, and lessons gathered along the way.*
 
-[← Return to the Enchiridion](../../README.md)
+[← Return to the Enchiridion](../../../../README.md)
 
 ---
 
@@ -70,4 +70,4 @@ Each mission is an opportunity to develop more than code:
 
 ---
 
-[← Return to the Enchiridion](../../README.md)
+[← Return to the Enchiridion](../../../../README.md)

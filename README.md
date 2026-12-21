@@ -13,7 +13,11 @@
 </p>
 
 <!-- DYNAMIC BANNER -->
-[![OG banner](./assets/enchiridion/table-of-contents/banners/banner-night.gif)](https://jovemog-dev.github.io/GSG-Portfolio/)
+<div align="center">
+  <a href="https://jovemog-dev.github.io/GSG-Portfolio/">
+    <img src="./assets/enchiridion/table-of-contents/banners/banner-day.gif" alt="OG banner"/>
+  </a>
+</div>
 
 <!-- CONTACT -->
 <div align="center">

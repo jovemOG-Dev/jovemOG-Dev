@@ -13,7 +13,11 @@
 </p>
 
 <!-- DYNAMIC BANNER -->
-[![OG banner]({{BANNER_URL}})](https://jovemog-dev.github.io/GSG-Portfolio/)
+<div align="center">
+  <a href="https://jovemog-dev.github.io/GSG-Portfolio/">
+    <img src="{{BANNER_URL}}" alt="OG banner"/>
+  </a>
+</div>
 
 <!-- CONTACT -->
 <div align="center">

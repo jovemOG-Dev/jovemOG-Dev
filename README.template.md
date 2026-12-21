@@ -538,7 +538,7 @@
 
 <div align="center">
   <a href="./assets/enchiridion/table-of-contents/decorations/easter-eggs/quoteOG.png">
-    <img src="./assets/enchiridion/table-of-contents/decorations/characters/jake.png" style="width:22%">
+    <img src="./assets/enchiridion/table-of-contents/decorations/characters/jake.png" style="width:28%">
   </a>
 </div>
 </div>

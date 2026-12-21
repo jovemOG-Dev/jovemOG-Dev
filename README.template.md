@@ -17,15 +17,14 @@
 
 <!-- CONTACT -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="blank">
-    <img src="./assets/enchiridion/table-of-contents/badges/linkedin-badge.svg" width="145" align="middle" alt="LinkedIn · Gabriel Silva Gomes"/>
+  <a href="https://www.linkedin.com/in/gabriel-silva-gomes" target="_blank">
+    <img src="./assets/enchiridion/table-of-contents/badges/linkedin-badge.svg" width="145" alt="LinkedIn · Gabriel Silva Gomes"/>
   </a>
   <a href="./assets/enchiridion/table-of-contents/decorations/easter-eggs/view.gif" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=jovemOG-Dev&label=Views&style=for-the-badge&color=blueviolet"
-         align="middle" alt="GitHub Profile Views"/>
+    <img src="https://enchiridion-views.ogabriels-dev.workers.dev/?username=et-camo-test&amp;style=enchiridion" width="129" alt="GitHub Profile Views"/>
   </a>
   <a href="mailto:ogabriels.dev@gmail.com" target="_blank">
-    <img src="./assets/enchiridion/table-of-contents/badges/email-badge.svg" width="125" align="middle" alt="Email · ogabriels.dev@gmail.com"/>
+    <img src="./assets/enchiridion/table-of-contents/badges/email-badge.svg" width="129" alt="Email · ogabriels.dev@gmail.com"/>
   </a>
 </div>
 

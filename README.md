@@ -15,7 +15,7 @@
 <!-- DYNAMIC BANNER -->
 <div align="center">
   <a href="https://jovemog-dev.github.io/GSG-Portfolio/">
-    <img src="./assets/enchiridion/table-of-contents/banners/banner-day.gif" alt="OG banner"/>
+    <img src="./assets/enchiridion/table-of-contents/banners/banner-afternoon.gif" alt="OG banner"/>
   </a>
 </div>
 
